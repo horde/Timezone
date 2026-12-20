@@ -14,19 +14,19 @@
     "keywords": [
         "olsen"
     ],
-    "time": "2026-10-02",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8.1",
-        "horde/date": "^3 || dev-FRAMEWORK_6_0",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
-        "horde/icalendar": "^3 || dev-FRAMEWORK_6_0",
-        "horde/vfs": "^3 || dev-FRAMEWORK_6_0"
+        "horde/date": "^3",
+        "horde/exception": "^3",
+        "horde/icalendar": "^3",
+        "horde/vfs": "^3"
     },
     "require-dev": {
         "pear/archive_tar": "^1.6",
         "psr/simple-cache": "^1 || ^2 || ^3",
-        "horde/http": "^3.1 || dev-FRAMEWORK_6_0"
+        "horde/http": "^3.1"
     },
     "suggest": {
         "pear/archive_tar": "*",
@@ -54,7 +54,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "2.x-dev"
+            "dev-FRAMEWORK_6_1": "2.x-dev"
         }
     }
 }
